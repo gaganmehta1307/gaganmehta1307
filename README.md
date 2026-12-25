@@ -1,77 +1,82 @@
-&lt;div align="center"&gt;
-  &lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,50:12304A,100:00D9FF&amp;height=220&amp;section=header&amp;text=Gagan%20Mehta&amp;fontSize=54&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Java%20Backend%20Developer%20%7C%20AI%20Engineer&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Gagan Mehta — Java Backend Developer and AI Engineer" /&gt;
-  &lt;br/&gt;
-  &lt;img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=900&amp;color=00D9FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+reliable+backend+systems;Exploring+LLMs%2C+RAG+%26+AI+engineering;Turning+ideas+into+useful+software" alt="Animated developer introduction" /&gt;
-  &lt;p&gt;
-    &lt;img src="https://img.shields.io/badge/Java-Backend-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java backend"/&gt;
-    &lt;img src="https://img.shields.io/badge/Spring_Boot-Framework-6DB33F?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot"/&gt;
-    &lt;img src="https://img.shields.io/badge/AI-LLMs%20%26%20RAG-00B8D9?style=for-the-badge" alt="AI LLM and RAG"/&gt;
-  &lt;/p&gt;
-  &lt;img src="https://komarev.com/ghpvc/?username=gaganmehta1307&amp;style=flat-square&amp;color=00B8D9&amp;label=PROFILE+VIEWS" alt="Profile views"/&gt;
-&lt;/div&gt;
+# Gagan Mehta
+
+### Java Backend Developer | AI Engineer
+
+![Profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:12304A,100:00D9FF&height=180&section=header&text=Gagan%20Mehta&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20AI%20Engineer&descAlignY=60&descSize=17)
+
+[![Java](https://img.shields.io/badge/Java-Backend-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-Framework-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![AI](https://img.shields.io/badge/AI-LLMs%20%26%20RAG-00B8D9?style=for-the-badge)](https://github.com/gaganmehta1307)
 
 ---
 
-## 👋 About Me
+## About Me
 
 I'm a Computer Engineering student graduating in **2027**, interested in building practical software with **Java, Spring Boot, and AI**.
 
-- ☕ Focused on Java backend development, REST APIs, and database-driven applications.
-- 🤖 Exploring LLMs, Retrieval-Augmented Generation (RAG), and AI-powered product features.
-- 🧩 I enjoy turning real problems into maintainable, useful applications.
-- 🌱 Currently strengthening problem-solving, backend engineering, and AI engineering fundamentals.
-- 🤝 Open to 2027 internships, collaborations, and entry-level opportunities.
+- Focused on Java backend development, REST APIs, and database-driven applications.
+- Exploring LLMs, Retrieval-Augmented Generation (RAG), and AI-powered product features.
+- Enjoy turning real problems into maintainable, useful applications.
+- Currently strengthening problem-solving, backend engineering, and AI engineering fundamentals.
+- Open to 2027 internships, collaborations, and entry-level opportunities.
 
-## 🧰 Tech Stack
+## Tech Stack
 
-&lt;div align="center"&gt;
+**Languages & Backend**
 
-**Languages &amp; Backend**
-
-&lt;img src="https://skillicons.dev/icons?i=java,spring,python,js,php,nodejs" alt="Java, Spring, Python, JavaScript, PHP and Node.js"/&gt;
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
 **Frontend**
 
-&lt;img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" alt="React, HTML, CSS, Tailwind CSS and Vite"/&gt;
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Databases &amp; Tools**
+**Databases & Tools**
 
-&lt;img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,docker,git,github,idea,vscode" alt="MySQL, MongoDB, PostgreSQL, Redis, Docker, Git, GitHub, IntelliJ IDEA and VS Code"/&gt;
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-&lt;/div&gt;
+## Featured Projects
 
-## 🚀 Featured Projects
+### CareerOS — AI Resume Analyzer
 
-### 🧠 CareerOS — AI Resume Analyzer
 An AI-assisted career platform focused on resume analysis, skill-gap insights, career roadmaps, and interview preparation.
 
 **Tech:** Spring Boot · React · RAG · Vector Search · AI integration
 
-### 🛠️ HelperHub
+### HelperHub
+
 A practical software project focused on solving user problems. Project details and technologies will be documented in its repository.
 
-### 🛒 MehtaMart
+### MehtaMart
+
 An e-commerce web project developed as part of CodeAlpha project work.
 
-[Explore my repositories](https://github.com/gaganmehta1307?tab=repositories)
+### Pulse
 
-### 💬 Pulse
 A social media platform project developed as part of CodeAlpha project work.
 
-[Explore my repositories](https://github.com/gaganmehta1307?tab=repositories)
+[Explore all my repositories](https://github.com/gaganmehta1307?tab=repositories)
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
-&lt;div align="center"&gt;
-  &lt;img height="165" src="https://github-readme-stats.vercel.app/api?username=gaganmehta1307&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=00D9FF&amp;icon_color=00D9FF&amp;text_color=CBD5E1&amp;rank_icon=github" alt="GitHub statistics"/&gt;
-  &lt;img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaganmehta1307&amp;layout=compact&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=00D9FF&amp;text_color=CBD5E1" alt="Most used languages"/&gt;
-&lt;/div&gt;
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=gaganmehta1307&show_icons=true&hide_border=true&bg_color=0B1220&title_color=00D9FF&icon_color=00D9FF&text_color=CBD5E1&rank_icon=github)
 
-&lt;div align="center"&gt;
-  &lt;img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=gaganmehta1307&amp;bg_color=0B1220&amp;color=CBD5E1&amp;line=00D9FF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph"/&gt;
-&lt;/div&gt;
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gaganmehta1307&layout=compact&hide_border=true&bg_color=0B1220&title_color=00D9FF&text_color=CBD5E1)
 
-## 🎯 Currently Focused On
+![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=gaganmehta1307&bg_color=0B1220&color=CBD5E1&line=00D9FF&point=FFFFFF&area=true&hide_border=true)
+
+## Currently Focused On
 
 - Building strong foundations in Java, Spring Boot, SQL, and REST API design.
 - Practising DSA and problem-solving in Java.
@@ -80,12 +85,10 @@ A social media platform project developed as part of CodeAlpha project work.
 
 ---
 
-&lt;div align="center"&gt;
-  &lt;h3&gt;✨ Let's Build Something Meaningful&lt;/h3&gt;
-  &lt;p&gt;Interested in backend engineering, applied AI, and thoughtful software products.&lt;/p&gt;
-  &lt;a href="https://github.com/gaganmehta1307"&gt;
-    &lt;img src="https://img.shields.io/badge/Explore%20My%20GitHub-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my GitHub"/&gt;
-  &lt;/a&gt;
-  &lt;br/&gt;&lt;br/&gt;
-  &lt;sub&gt;Designed with curiosity, consistency, and a love for building.&lt;/sub&gt;
-&lt;/div&gt;
+### Let's Build Something Meaningful
+
+Interested in backend engineering, applied AI, and thoughtful software products.
+
+[![Explore My GitHub](https://img.shields.io/badge/Explore%20My%20GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gaganmehta1307)
+
+![Profile views](https://komarev.com/ghpvc/?username=gaganmehta1307&style=flat-square&color=00B8D9&label=PROFILE+VIEWS)
