@@ -72,7 +72,7 @@ A social media platform project developed as part of CodeAlpha project work.
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=gaganmehta1307&show_icons=true&hide_border=true&bg_color=0B1220&title_color=00D9FF&icon_color=00D9FF&text_color=CBD5E1&rank_icon=github)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gaganmehta1307&layout=compact&hide_border=true&bg_color=0B1220&title_color=00D9FF&text_color=CBD5E1)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gaganmehta1307&layout=compact&hide=Jupyter%20Notebook&hide_border=true&bg_color=0B1220&title_color=00D9FF&text_color=CBD5E1)
 
 ![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=gaganmehta1307&bg_color=0B1220&color=CBD5E1&line=00D9FF&point=FFFFFF&area=true&hide_border=true)
 
